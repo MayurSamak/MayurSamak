@@ -113,8 +113,10 @@ I study Computer Science and Engineering (Cyber Security) at **DSCE**. I build p
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MayurSamak&show_icons=true&theme=tokyonight&hide_border=true" alt="MayurSamak GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayurSamak&layout=compact&theme=tokyonight&hide_border=true" alt="MayurSamak top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MayurSamak&theme=tokyonight" alt="MayurSamak GitHub profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MayurSamak&theme=tokyonight" alt="MayurSamak GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MayurSamak&theme=tokyonight" alt="MayurSamak top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=MayurSamak&theme=tokyonight&hide_border=true" alt="MayurSamak GitHub streak" />
 
