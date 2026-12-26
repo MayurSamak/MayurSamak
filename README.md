@@ -106,6 +106,8 @@ I study Computer Science and Engineering (Cyber Security) at **DSCE**. I build p
 - 🏐 Volleyball
 - 🚴 Cycling
 - 🏠 Helping Parents with home works
+- 📚 Reading Books
+- 🤖 Researching New Tech & AI
 
 ---
 
