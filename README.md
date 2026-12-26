@@ -122,9 +122,21 @@ I study Computer Science and Engineering (Cyber Security) at **DSCE**. I build p
 
 <img src="https://raw.githubusercontent.com/MayurSamak/MayurSamak/output/github-contribution-grid-snake.svg" alt="Contribution snake — appears after the snake workflow runs once" />
 
+### 👾 Pac-Man contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MayurSamak/MayurSamak/output-pacman/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MayurSamak/MayurSamak/output-pacman/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph — appears after the Pac-Man workflow runs once" src="https://raw.githubusercontent.com/MayurSamak/MayurSamak/output-pacman/pacman-contribution-graph.svg" />
+</picture>
+
+### 🏙️ 3D contribution skyline
+
+<img src="https://raw.githubusercontent.com/MayurSamak/MayurSamak/main/profile-3d-contrib/profile-green-animate.svg" alt="3D contribution skyline — appears after the 3D workflow runs once" />
+
 </div>
 
-> The contribution snake appears after the included GitHub Actions workflow (`.github/workflows/snake.yml`) runs once in this profile repo.
+> Snake, Pac-Man and 3D skyline appear after their included GitHub Actions workflows run once in this profile repo (Actions tab → Run workflow for each).
 
 ---
 
