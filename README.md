@@ -122,19 +122,6 @@ I study Computer Science and Engineering (Cyber Security) at **DSCE**. I build p
 
 <img src="https://raw.githubusercontent.com/MayurSamak/MayurSamak/output/github-contribution-grid-snake.svg" alt="Contribution snake — appears after the snake workflow runs once" />
 
-### 🏆 Trophy shelf
-
-![TV Launcher APK shipped](https://img.shields.io/badge/🏆_TV_Launcher-APK_Shipped-F78E3B?style=for-the-badge)
-![Wi-Fi Fix live](https://img.shields.io/badge/🏆_Wi--Fi_Fix-Live-00C7B7?style=for-the-badge)
-![Portfolio live](https://img.shields.io/badge/🏆_Portfolio-Live-F26060?style=for-the-badge)
-![Hindi series weekly](https://img.shields.io/badge/🏆_Hindi_Series-Weekly-7C3AED?style=for-the-badge)
-![Group podcast weekly](https://img.shields.io/badge/🏆_Group_Podcast-Weekly-111111?style=for-the-badge)
-
-### 📈 Activity graph
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MayurSamak&theme=tokyonight" alt="MayurSamak productive time activity" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MayurSamak&theme=tokyonight" alt="MayurSamak most commit language" />
-
 ### 👾 Pac-Man contribution graph
 
 <picture>
